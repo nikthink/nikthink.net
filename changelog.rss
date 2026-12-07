@@ -14,6 +14,15 @@
         <atom:link href="https://nikthink.net/changelog.rss" rel="self" type="application/rss+xml"/>
         <!-- SCRIPT_ADD_ITEMS_HERE  -->
         <item>
+            <title>added notable aella post</title>
+            <link>https://nikthink.net/notes/notable-ratshpere-and-eashpere-posts.html</link>
+            <description>
+                added notable aella post
+            </description>
+            <pubDate>Sun, 06 Dec 2026 18:56:25 -0800</pubDate>
+            <guid isPermaLink="false">urn:uuid:bda47589-7887-4601-b0f2-6063570d1a1b</guid>
+        </item>
+        <item>
             <title>misc updates</title>
             <link>https://nikthink.net/</link>
             <description>

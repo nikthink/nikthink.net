@@ -181,6 +181,7 @@ posts from Aella on [Knowingless substack](https://aella.substack.com/).
 in no particular order.
 
 ### Loved aella posts
+- [The Other Porn Land](https://aella.substack.com/p/the-other-porn-land)
 - on status: https://aella.substack.com/p/pt4-power-hierarchies
 - on non-monogamy: https://aella.substack.com/p/the-pain-and-the-glory-of-nonmonogamy
 
