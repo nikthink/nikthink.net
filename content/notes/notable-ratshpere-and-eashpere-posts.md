@@ -197,3 +197,7 @@ posts from the blog [Hopeful Monsters](https://www.hopefulmons.com),
 from Étienne Fortier-Dubois.
 
 - [Remaining Ambitious](https://www.hopefulmons.com/p/remaining-ambitious)
+
+## Sych
+### Loved sych posts
+- [Your Childhood Is Wrong](https://sychstar.substack.com/p/your-childhood-is-wrong)
