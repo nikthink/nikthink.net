@@ -1,3 +1,10 @@
+- title: 'Rogue One: A Star Wars Story'
+  releaseYear: 2016
+  ratingOn10: 7
+  ratedDateOnly: 2026-12-19
+  imdbUrl: 'https://www.imdb.com/title/tt3748528'
+  imdbRuntimeMin: 133
+  tags: todo
 - title: Flow
   releaseYear: 2024
   ratingOn10: 9
@@ -78,7 +85,7 @@
   ratedDateOnly: 2025-12-05
   imdbUrl: 'https://www.imdb.com/title/tt12300742'
   imdbRuntimeMin: 118
-  tags: sci-fy comedy
+  tags: sci-fi comedy
 - title: Train Dreams
   releaseYear: 2025
   ratingOn10: 8

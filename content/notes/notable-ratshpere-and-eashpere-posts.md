@@ -116,6 +116,7 @@ posts from the [ea forum](https://forum.effectivealtruism.org/) (eaf).
 
 - stats on genpop opinion of ea: https://forum.effectivealtruism.org/posts/Ypb6s6zwFiEKBiL3G/wave-2-of-pulse-awareness-and-perceptions-of-effective
 - is ai a bubble: https://forum.effectivealtruism.org/posts/im59y2Au7zC5ofuKe/is-the-ai-industry-in-a-bubble
+- effectiveness of ai safety and donations to ai safety: https://forum.effectivealtruism.org/posts/Nhk6fEe7K8EDCkkMN/i-m-clueless-if-our-money-has-made-ai-safer
 
 ### Liked eaf posts
 posts i liked enough to be worth noting down for further reference but not
